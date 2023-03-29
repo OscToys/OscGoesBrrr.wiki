@@ -1,8 +1,6 @@
-> You can get the deviceId from the BIO Status panel while the device is connected!
-
 ## Force a toy to only link with a certain penetrator / orifice
 
-By default, OscGoesBrrr will bind all devices to all orifices and penetrators. You can force a device to only bind to one or the other by setting `<deviceId>.type` to `orf` or `pen`. Alternatively, you can set `<deviceId>.id` to the ID name of the penetrator or orifice if you only want one specific one.
+By default, OscGoesBrrr will bind all devices to all orifices and penetrators. You can force a device to only bind to one or the other by setting `<deviceId>.type` to `orf` or `pen`. Alternatively, you can set `<deviceId>.id` to the ID name of the penetrator or orifice if you only want one specific one. You can get the deviceId from the `Intiface Status` panel while the device is connected!
 
 Example (bind the lovensehush-0 device to the `OGB/Orf/Hips` and `OGB/Orf/LHand` orifice):
 ```
