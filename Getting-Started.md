@@ -2,7 +2,7 @@
 
 ## 1. Upgrade your avatars with OGB support
 
-* Follow the instructions at [How to add OscGoesBrrr support to an avatar](https://osc.toys/avatar)
+* Follow the instructions at [Avatar Setup](https://osc.toys/avatar)
 * **Your partners will also need to upgrade in order to trigger your parts.** (Same instructions for them)
   * If your partners do not upgrade their avatar using the OGB tool, your parts can still interact with their hands, feet, head, or (to a lesser extent) penetrators configured with Poiyomi TPS 8.1.
 * Don't have an avatar to test with yet? Here's a public avatar upgraded with OGB, with a SFW penetrator in one hand and SFW orifice in the other: https://vrchat.com/home/world/wrld_1b6c8376-b854-44c9-9cd2-0f12528e4c09
