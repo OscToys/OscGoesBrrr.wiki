@@ -103,7 +103,7 @@ Have head pat haptics? Or just want to make something else cause vibrations from
 
 ![image](https://user-images.githubusercontent.com/117542830/228828103-cfbfbc9b-939a-4ff0-bee8-e833d538d0b4.png)
 
-* In your OscGoesBrrr advanced settings:
+* In your OscGoesBrrr Settings box:
 ```
 devicename-0.linear=0
 devicename-0.key=paramyouused
@@ -119,7 +119,7 @@ Note that this isn't perfect for animation, since remote users will see the chan
 
 ## VRChat Avatar OSC Config Files
 
-By default, OGB will delete all json config files from the VRChat OSC config directory every time they appear. This is because if you upload a new version of an avatar, vrchat will otherwise not update these files, and will thus never send out any additional OSC parameters that you have added. If you wish to disable this feature (not recommended), you can put `keepOscConfigs=1` in the OGB advanced settings. Beware that this will likely result in your avatar's OSC updates not being properly reflected in the future. If OGB deleted a config that you customized, and you really want it back, no worries -- it always backs them up first to a subfolder in the VRChat appdata directory named `OSC.bak`.
+By default, OGB will delete all json config files from the VRChat OSC config directory every time they appear. This is because if you upload a new version of an avatar, vrchat will otherwise not update these files, and will thus never send out any additional OSC parameters that you have added. If you wish to disable this feature (not recommended), you can put `keepOscConfigs=1` in the OGB Settings box. Beware that this will likely result in your avatar's OSC updates not being properly reflected in the future. If OGB deleted a config that you customized, and you really want it back, no worries -- it always backs them up first to a subfolder in the VRChat appdata directory named `OSC.bak`.
 
 ## Customize Intiface Port
 
