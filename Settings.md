@@ -91,7 +91,7 @@ Alternatively, you can change the port OscGoesBrrr listens to by setting `osc.po
 
 You can proxy to multiple ports by separating with a comma.
 
-## Head Pats?
+## Vibrate using a normal contact receiver / parameter
 
 Have head pat haptics? Or just want to make something else cause vibrations from people's hands, but it isn't really an orifice or a penetrator?
 
@@ -101,7 +101,7 @@ Have head pat haptics? Or just want to make something else cause vibrations from
 * Give it a parameter named whatever you'd like
 * Note: You cannot use a capsule, only a sphere. Height must be 0. VRChat always says proximity is 0 if you use a capsule for some reason.
 
-![image](uploads/c3057a3673cca3e35f920c79a048c33e/image.png)
+![image](https://user-images.githubusercontent.com/117542830/228828103-cfbfbc9b-939a-4ff0-bee8-e833d538d0b4.png)
 
 * In your OscGoesBrrr advanced settings:
 ```
