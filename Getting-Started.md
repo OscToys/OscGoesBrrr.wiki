@@ -9,7 +9,7 @@
 
 ## 2. Run OscGoesBrrr
 
-* Install OGB from https://osc.toys/download
+* Install and run OGB from https://osc.toys/download
 
 > Running mac or linux? OGB hasn't been tested on them, but you can probably clone the repo, make sure nodejs is installed, then `npm install && npm run build && npm start`
 
