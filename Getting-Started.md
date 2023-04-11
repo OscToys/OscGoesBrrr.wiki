@@ -1,4 +1,4 @@
-## Need help? Join the VRCFury Discord https://vrcfury.com/discord
+## Need help? Join the OscGoesBrrr Discord at https://osc.toys/discord
 
 ## 1. Upgrade your avatars with OGB support
 
