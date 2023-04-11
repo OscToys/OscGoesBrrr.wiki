@@ -1,4 +1,4 @@
-## Need help? Join the VRCFury Discord https://vrcfury.com/discord
+## Need help? Join the VRCFury Discord https://osc.toys/discord
 
 ## 1. Add VRCFury to your project
 
