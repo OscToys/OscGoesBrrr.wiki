@@ -26,10 +26,9 @@
 
 **B. OR use your phone:**
 
-> Note: Intiface Mobile only works when the app is in the foreground right now. This means you'll have to keep your phone screen on, and the app focused. This is an issue being worked on by the Intiface developers.
-
 * Download Intiface Central for [Android](https://play.google.com/store/apps/details?id=com.nonpolynomial.intiface_central) or [IOS](https://apps.apple.com/us/app/intiface-central/id6444728067)
 * If using android, enable "Use App Foregrounding" in the Intiface app options, which will allow it to keep working with the screen off
+* If using IOS, currently you must keep the phone on and app in the foreground at all times (sorry! Bug the Intiface discord to fix this :))
 * Make sure your phone is on the same wifi as your computer
 * Run the app, and take note of the `Server IP`
 * In OGB's Advanced Settings box, put `bio.port=192.168.1.199:12345` (replace the IP address with the server IP shown in the app)
