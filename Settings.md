@@ -111,7 +111,8 @@ devicename-0.linear=0
 devicename-0.key=paramyouused
 ```
 
-If you leave off the linear=0 line, it'll vibrate stronger based on proximity to the center, rather than stronger during movement.
+* Replace `paramyouused` with the parameter name you created above
+* If you leave off the linear=0 line, it'll vibrate stronger based on proximity to the center, rather than stronger during movement.
 
 ## Send penetration amount back to your avatar
 
