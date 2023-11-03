@@ -48,15 +48,4 @@ BEWARE! By baking the components, the avatar will only be capable of triggering 
 
 ## Why doesn't OGB re-use lights using parent constraints?
 
-When setting up raliv orifices by hand, using parent constraints to move a single orifice around may be helpful to ensure only one orifice is enabled at a time (enabling more that one can cause some very unusual issues!).
-
-So why don't OGB orifices use this trick?
-
-* Deactivated lights have no impact on render performance, meaning it's not bad to have extra lights that are off.
-* A single orifice uses 2 lights, which already marks your vrchat avatar as "Very Poor." Additional lights won't make your performance rank any worse.
-* Parent constraints are very slightly less performant than placing objects directly on their parent bone.
-* If sharing one orifice to multiple locations, OGB is unable to detect which specific orifice is penetrated since they all share the same parameter name.
-* When orifice light and contact installation is automated by VRCFury, it already ensures only one can be activate at a time by using parameter drivers.
-* Constraints introduce massive amounts of jitter to contacts due to a vrchat bug. This causes unexpected variations in depth animations and haptics.
-
-To put it simply: Re-using lights is actually less feature-rich and slightly less performant.
+Moved to http://vrcfury.com/sps/constraints
