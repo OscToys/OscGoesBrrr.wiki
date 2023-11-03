@@ -57,5 +57,6 @@ So why don't OGB orifices use this trick?
 * Parent constraints are very slightly less performant than placing objects directly on their parent bone.
 * If sharing one orifice to multiple locations, OGB is unable to detect which specific orifice is penetrated since they all share the same parameter name.
 * When orifice light and contact installation is automated by VRCFury, it already ensures only one can be activate at a time by using parameter drivers.
+* Constraints introduce massive amounts of jitter to contacts due to a vrchat bug. This causes unexpected variations in depth animations and haptics.
 
 To put it simply: Re-using lights is actually less feature-rich and slightly less performant.
