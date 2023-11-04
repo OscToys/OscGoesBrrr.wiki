@@ -30,8 +30,8 @@
 * If using android, enable "Use App Foregrounding" in the Intiface app options, which will allow it to keep working with the screen off
 * If using IOS, currently you must keep the phone on and app in the foreground at all times (sorry! Bug the Intiface discord to fix this :))
 * Make sure your phone is on the same wifi as your computer
-* Run the app, and take note of the `Server IP`
-* In OGB's Advanced Settings box, put `bio.port=192.168.1.199:12345` (replace the IP address with the server IP shown in the app)
+* Run the app, and take note of the `Server Address`
+* In OGB's `Settings` box, put `bio.port=192.168.1.199:12345` (replace the IP address with the server IP shown in the app)
 
 ## 4. Enable OSC
 * In VRChat, in the radial hand menu, ensue that Options -> OSC -> Enabled is on.
