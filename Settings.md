@@ -97,22 +97,12 @@ You can proxy to multiple ports by separating with a comma.
 
 Have head pat haptics? Or just want to make something else cause vibrations from people's hands, but it isn't really an orifice or a penetrator?
 
-* Create a contact receiver where you want the interaction to happen
-* Set the mode to Proximity (not Constant)
-* Give it the collider tags Hands + Fingers
-* Give it a parameter named whatever you'd like
-* Note: You cannot use a capsule, only a sphere. Height must be 0. VRChat always says proximity is 0 if you use a capsule for some reason.
-
-![image](https://user-images.githubusercontent.com/117542830/228828103-cfbfbc9b-939a-4ff0-bee8-e833d538d0b4.png)
-
-* In your OscGoesBrrr Settings box:
-```
-devicename-0.linear=0
-devicename-0.key=paramyouused
-```
-
-* Replace `paramyouused` with the parameter name you created above
-* If you leave off the linear=0 line, it'll vibrate stronger based on proximity to the center, rather than stronger during movement.
+* Create a new empty object where you want the interaction to happen
+* Add a `VRCFury - Haptic Touch Receiver` component to the new object
+* Give it a name (as it will show up in OscGoesBrrr)
+* Give it a radius (haptics will begin when something touches the outside, and will max out when the center is touched)
+* No OGB configuration is needed. The touch receiver should show up in OGB automatically.
+* If you prefer vibration from motion, rather than proximity to the middle, you might try `all.linear=0` in the OGB settings box. (But beware this will also affect penetration).
 
 ## Send penetration amount back to your avatar
 
