@@ -93,7 +93,7 @@ Alternatively, you can change the port OscGoesBrrr listens to by setting `osc.po
 
 You can proxy to multiple ports by separating with a comma.
 
-## Vibrate using a normal contact receiver / parameter
+## Vibrate when non-SPS things are touched
 
 Have head pat haptics? Or just want to make something else cause vibrations from people's hands, but it isn't really an orifice or a penetrator?
 
