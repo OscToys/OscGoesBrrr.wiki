@@ -25,24 +25,17 @@
 
 ## **No orifices yet? No Problem!**
 
-* You don't need DPS or TPS to have a fully-featured orifice! OGB orifices are **fully** DPS and TPS compatible, and come with their own menu toggles by default! **There's no reason to use DPS or TPS orifices ever again.**
-* Click `Tools > VRCFury > Haptics > Create Haptic Socket`
-* Move the created object onto the appropriate bone, then rotate it into position
-* Don't forget, you'll need to turn the hole on or off in your in-game menu! All added holes will be automatically available in the "Holes" expression menu. To customize the name of the orifice in the menu, set the `Name` field in the Orifice component on the new object you created.
+* You can easily add VRCFury SPS Sockets for free, which are 100% compatible with the old systems!
+* https://vrcfury.com/sps/#how-to-set-up-a-socket
 
 ## Note for prefab artists
 
-If you distribute penetrator prefabs, orifice prefabs, or avatar bases containing either, I'd recommend running this upgrade tool and then distributing VRCFury along with your prefab.
-
-However, if you would prefer your prefab to be standalone without a VRCFury dependency, you can select the penetrator or orifice component, then go to `Tools > VRCFury > Haptics > Bake Haptic Component`. This will convert the component into vrchat senders immediately.
-
-BEWARE! By baking the components, the avatar will only be capable of triggering OTHER'S toys. For the avatar owner's toys to work, they will need to run the VRCFury upgrade tool on the avatar again to convert the baked colliders back into components.
+If you distribute penetrator prefabs, orifice prefabs, or avatar bases containing either, we recommend running this upgrade tool and then instructing users to download VRCFury along with your prefab.
 
 ## How to add a penetrator without DPS or TPS
 
-* Note that without DPS or TPS, your penetrator will not "deform into" orifices, OGB will only make toy support work.
-* Add a `VRCFury Haptic Plug` component to the object with the penetrator's mesh component. The length and radius should be detected automatically.
-* If you don't have a separate penetrator mesh, or the calculated dimensions don't look right, add the component to an empty attached to the proper bone instead, then uncheck `Detect length / radius from mesh` and specify them manually. You can move / rotate the empty into position.
+* You can easily setup a VRCFury SPS Plug for free, which is 100% compatible with the old systems!
+* https://vrcfury.com/sps/#how-to-set-up-a-plug
 
 ## Why doesn't OGB re-use lights using parent constraints?
 
