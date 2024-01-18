@@ -3,8 +3,6 @@
 ## 1. Add VRCFury to your project
 
 * Download VRCFury from https://vrcfury.com/download
-* Drag the unitypackage into your project
-* If you already had VRCFury installed before, click `Tools > VRCFury > Update VRCFury`
 
 ## 2. Run the VRCFury SPS Upgrader
 * Click the main object for your avatar in the hierarchy on the left
