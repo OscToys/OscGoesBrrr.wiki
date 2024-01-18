@@ -6,12 +6,12 @@
 * Drag the unitypackage into your project
 * If you already had VRCFury installed before, click `Tools > VRCFury > Update VRCFury`
 
-## 2. Run the VRCFury Haptic Upgrader
+## 2. Run the VRCFury SPS Upgrader
 * Click the main object for your avatar in the hierarchy on the left
 
 ![image](https://user-images.githubusercontent.com/117542830/228536777-a3416c39-9fd6-433b-9e30-a4c4fee1e907.png)
 
-* At the top of the window, click `Tools > VRCFury > Haptics > Upgrade Legacy Haptics`
+* At the top of the window, click `Tools > VRCFury > SPS > Upgrade Legacy Haptics`
 
 ![image](https://user-images.githubusercontent.com/117542830/228536815-96918719-964c-478d-ae1d-3e72bc7573ab.png)
 
