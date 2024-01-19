@@ -1,1 +1,1 @@
-Welcome to the OscGoesBrrr wiki!
+Moved to https://osc.toys
